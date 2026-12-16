@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send an Inquiry – Satama Boats</title>
+  <meta name="description" content="Ask Satama Boats about a boat for sale, book a test drive or find our contact details and opening hours.">
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">Satama<span>Boats</span></a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#boats">Boats for Sale</a></li>
+          <li><a href="boat1.html">Terhi 475 Twin C</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <nav class="breadcrumb container" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="index.html">Home</a></li>
+        <li><span aria-current="page">Contact</span></li>
+      </ol>
+    </nav>
+
+    <section class="section">
+      <div class="container">
+        <h1 class="section-title">Send an inquiry</h1>
+        <p class="section-lead">Interested in one of our boats or want to book a test drive? Try the demo form with sample details. No inquiry will be sent. Fields marked with <span class="req">*</span> are required.</p>
+
+        <div class="contact-grid">
+          <form class="form-card" action="thank-you.html" method="get">
+            <div class="form-row">
+              <label for="name">Name <span class="req">*</span></label>
+              <input type="text" id="name" name="name" autocomplete="name" required minlength="2" maxlength="80">
+            </div>
+
+            <div class="form-row">
+              <label for="email">Email address <span class="req">*</span></label>
+              <input type="email" id="email" name="email" autocomplete="email" required aria-describedby="email-hint">
+              <p class="field-hint" id="email-hint">For example: name@example.com</p>
+            </div>
+
+            <div class="form-row">
+              <label for="phone">Phone number <span class="optional">(optional)</span></label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="\+?[0-9 ]{6,20}" aria-describedby="phone-hint">
+              <p class="field-hint" id="phone-hint">Digits, spaces and + only, e.g. +358 40 123 4567</p>
+            </div>
+
+            <div class="form-row">
+              <label for="boat">Boat of interest <span class="req">*</span></label>
+              <select id="boat" name="boat" required>
+                <option value="">– Select a boat –</option>
+                <option value="terhi-475">Terhi 475 Twin C – €13 900</option>
+                <option value="suvi-520">Suvi 520 – €24 500</option>
+                <option value="kalla-450">Kalla 450 Al – €9 800</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Message <span class="req">*</span></label>
+              <textarea id="message" name="message" rows="6" required minlength="10" maxlength="2000" aria-describedby="message-hint"></textarea>
+              <p class="field-hint" id="message-hint">At least 10 characters. Tell us what you would like to know.</p>
+            </div>
+
+            <button class="btn" type="submit">Preview inquiry</button>
+          </form>
+
+          <aside class="contact-info" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact information</h2>
+            <address>
+              <strong>Satama Boats Oy</strong><br>
+              Satamatie 12<br>
+              67100 Kokkola, Finland<br><br>
+              Phone: <a href="tel:+358401234567">+358 40 123 4567</a><br>
+              Email: <a href="mailto:info@satamaboats.fi">info@satamaboats.fi</a>
+            </address>
+
+            <h3>Opening hours</h3>
+            <table class="hours">
+              <tbody>
+                <tr><th scope="row">Monday–Friday</th><td>9:00–17:00</td></tr>
+                <tr><th scope="row">Saturday</th><td>10:00–14:00</td></tr>
+                <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+              </tbody>
+            </table>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2>Satama Boats</h2>
+          <address>
+            Satamatie 12<br>
+            67100 Kokkola, Finland
+          </address>
+        </div>
+        <div>
+          <h2>Contact</h2>
+          <ul>
+            <li>Phone: <a href="tel:+358401234567">+358 40 123 4567</a></li>
+            <li>Email: <a href="mailto:info@satamaboats.fi">info@satamaboats.fi</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Opening hours</h2>
+          <ul>
+            <li>Mon–Fri 9:00–17:00</li>
+            <li>Sat 10:00–14:00</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© 2026 Satama Boats. Student project – fictional dealership.</p>
+    </div>
+  </footer>
+</body>
+</html>
